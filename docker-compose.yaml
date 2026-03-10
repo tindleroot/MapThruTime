@@ -1,0 +1,10 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: mapthrutime:latest
+    container_name: mapthrutime
+    ports:
+      - "5173:80"
+    restart: unless-stopped

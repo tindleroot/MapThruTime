@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: mapthrutime
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: mapthrutime
+  template:
+    metadata:
+      labels:
+        app: mapthrutime
+    spec:
+      containers:
+        - name: mapthrutime
+          image: mapthrutime:latest
+          imagePullPolicy: Never
+          ports:
+            - containerPort: 80
